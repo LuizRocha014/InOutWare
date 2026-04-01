@@ -33,7 +33,7 @@ dependencies:
   flutter_localization: ^0.3.3
   intl: ^0.19.0
   componentes_lr:
-    path: C:\personalProjects\FlutterComponentes
+    path: C:\Repository\FlutterComponentes
   boleto_utils: ^1.0.3
   pretty_qr_code: ^3.3.0
   font_awesome_flutter: ^10.7.0
